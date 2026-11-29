@@ -18,4 +18,5 @@ int main() {
     } else if (current_hour >= 6) {
         std::cout << "Good morning, " << name << '\n';
     }
+    std::cout << ")))\n";
 }
