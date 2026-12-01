@@ -4,8 +4,8 @@
 int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
     QMainWindow window;
-    window.setWindowTitle("Hello, Qt");
-    window.resize(400, 300);
+    window.setWindowTitle("My window");
+    window.resize(600, 800);
     window.show();
     return app.exec();
 }
