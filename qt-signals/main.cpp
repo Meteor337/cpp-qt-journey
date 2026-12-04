@@ -28,9 +28,11 @@ int main(int argc, char *argv[]) {
                                               "This is a warning button");
                      });
     // add the button_question on window
-    QObject::connect(button_question, &QPushButton::clicked, [&window]() {
-        QMessageBox::question(&window, "Question", "This is a question button");
-    });
+    QObject::connect(button_question, &QPushButton::clicked, &window,
+                     [&window]() {
+                         QMessageBox::question(&window, "Question",
+                                               "This is a question button");
+                     });
 
     window.show();
     return app.exec();
