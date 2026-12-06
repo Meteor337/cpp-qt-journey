@@ -10,7 +10,7 @@ public:
     explicit TextLabel(QWidget *parent = nullptr);
 
 private slots:
-    void on_change_label(const QString &str);
+    void on_change_label(const QString &user_input);
 
 private:
     QLabel *m_label{nullptr};
